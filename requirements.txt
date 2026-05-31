@@ -88,7 +88,7 @@ packaging==24.2
 pandas==2.2.3
 pandas-stubs==2.2.3.250308
 pandera==0.23.0
-parso==0.8.4
+parso==0.8.7
 pathspec==0.12.1
 pbr==6.1.1
 pdoc==15.0.1
