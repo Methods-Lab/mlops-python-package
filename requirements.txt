@@ -114,7 +114,7 @@ pydantic-settings==2.8.1
 pygments==2.19.1
 pynvml==12.0.0
 pyparsing==3.2.1
-pytest==8.3.5
+pytest==9.0.3
 pytest-cov==6.0.0
 pytest-mock==3.14.0
 pytest-xdist==3.6.1
